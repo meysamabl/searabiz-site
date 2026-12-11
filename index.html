@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Searabiz | AI Development for Small &amp; Medium Businesses</title>
+<meta name="description" content="Searabiz builds practical AI for small and medium businesses: custom AI apps, chatbots and assistants, workflow automation and integrations that save time and grow revenue.">
+<meta property="og:title" content="Searabiz | AI Development for Small & Medium Businesses">
+<meta property="og:description" content="Practical, affordable AI solutions built for growing businesses.">
+<meta property="og:url" content="https://searabiz.com/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://searabiz.com/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#06141c">
+<link rel="canonical" href="https://searabiz.com/">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"Searabiz","url":"https://searabiz.com","logo":"https://searabiz.com/assets/logo.svg","description":"AI development for small and medium businesses.","telephone":"+1-757-773-7363","email":"support@searabiz.com","address":{"@type":"PostalAddress","streetAddress":"122 Lake Dr","addressLocality":"Sterling","addressRegion":"VA","addressCountry":"US"}}
+</script>
+<style>
+:root{
+  --bg:#06141c; --bg-2:#0a1f2a; --teal:#0e7490; --cyan:#0891b2; --glow:#22d3ee; --mint:#67e8f9;
+  --paper:#f7fafb; --white:#fff; --ink:#0b1b24; --muted:#5a6b75; --line:#e2e9ed; --line-d:rgba(255,255,255,.09);
+  --head:"Space Grotesk",system-ui,sans-serif; --sans:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --w:1200px; --r:18px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:var(--sans);color:var(--ink);background:var(--paper);line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img,svg{display:block;max-width:100%}
+.wrap{width:min(var(--w),100% - 48px);margin-inline:auto}
+h1,h2,h3{font-family:var(--head);font-weight:600;line-height:1.1;letter-spacing:-.025em}
+h2{font-size:clamp(2rem,4vw,3.1rem)}
+h3{font-size:1.25rem;letter-spacing:-.01em}
+.eyebrow{display:inline-flex;align-items:center;gap:.5rem;font-family:var(--head);font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--cyan)}
+.eyebrow::before{content:"";width:18px;height:2px;background:currentColor;border-radius:2px}
+.grad{background:linear-gradient(100deg,var(--mint),var(--glow) 40%,#38bdf8);-webkit-background-clip:text;background-clip:text;color:transparent}
+.btn{display:inline-flex;align-items:center;gap:.55rem;padding:.95rem 1.45rem;border-radius:12px;font-weight:600;font-size:.95rem;transition:transform .2s,background .2s,box-shadow .2s,border-color .2s;border:1px solid transparent;cursor:pointer;font-family:var(--sans)}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:linear-gradient(135deg,var(--teal),var(--cyan));color:#fff;box-shadow:0 8px 24px -8px rgba(8,145,178,.6)}
+.btn-primary:hover{box-shadow:0 12px 30px -8px rgba(8,145,178,.8)}
+.btn-ghost{border-color:rgba(255,255,255,.18);color:#fff;background:rgba(255,255,255,.03)}
+.btn-ghost:hover{border-color:rgba(255,255,255,.35)}
+section{padding:120px 0}
+
+/* header */
+header{position:fixed;inset:0 0 auto;z-index:50;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+header.scrolled{background:rgba(6,20,28,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:var(--line-d)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:76px;color:#fff}
+.logo{display:flex;align-items:center;gap:.7rem;font-family:var(--head);font-weight:700;font-size:1.3rem;letter-spacing:.06em}
+.logo img{width:40px;height:36px}
+.nav ul{display:flex;gap:2.2rem;list-style:none;font-size:.93rem}
+.nav ul a{color:rgba(255,255,255,.72);transition:color .2s}
+.nav ul a:hover{color:#fff}
+.nav .btn{padding:.65rem 1.15rem}
+.menu-btn{display:none;background:none;border:0;color:#fff;cursor:pointer;padding:6px}
+
+/* hero */
+.hero{position:relative;min-height:100vh;display:flex;align-items:center;background:var(--bg);color:#fff;overflow:hidden;padding:0}
+#net{position:absolute;inset:0;width:100%;height:100%;opacity:.55}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(55% 55% at 78% 30%,rgba(8,145,178,.28),transparent 65%),radial-gradient(45% 50% at 5% 100%,rgba(14,116,144,.3),transparent 60%);pointer-events:none}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:200px;background:linear-gradient(transparent,var(--bg));pointer-events:none}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:4rem;align-items:center;padding:150px 0 110px}
+.pill{display:inline-flex;align-items:center;gap:.55rem;padding:.45rem .95rem;border-radius:999px;border:1px solid rgba(103,232,249,.25);background:rgba(8,145,178,.1);font-size:.85rem;color:var(--mint)}
+.pill i{width:7px;height:7px;border-radius:50%;background:var(--glow);box-shadow:0 0 10px var(--glow)}
+.hero h1{font-size:clamp(2.7rem,6vw,4.7rem);margin:1.5rem 0 1.4rem}
+.hero p.lead{font-size:clamp(1.05rem,1.5vw,1.2rem);color:rgba(255,255,255,.7);max-width:580px}
+.ctas{display:flex;gap:1rem;flex-wrap:wrap;margin-top:2.3rem}
+.trust{display:flex;gap:2rem;flex-wrap:wrap;margin-top:3rem;font-size:.9rem;color:rgba(255,255,255,.6)}
+.trust span{display:flex;align-items:center;gap:.5rem}
+.trust svg{color:var(--glow)}
+
+/* hero card */
+.console{background:rgba(10,31,42,.75);border:1px solid var(--line-d);border-radius:20px;backdrop-filter:blur(8px);box-shadow:0 40px 80px -30px rgba(0,0,0,.6);overflow:hidden}
+.console-top{display:flex;gap:6px;padding:14px 16px;border-bottom:1px solid var(--line-d)}
+.console-top b{width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,.15)}
+.console-body{padding:22px;display:grid;gap:14px;font-size:.9rem}
+.msg{padding:12px 14px;border-radius:14px;max-width:88%;line-height:1.5}
+.msg.u{background:rgba(255,255,255,.06);justify-self:end;color:rgba(255,255,255,.85)}
+.msg.a{background:linear-gradient(135deg,rgba(14,116,144,.45),rgba(8,145,178,.25));border:1px solid rgba(103,232,249,.18)}
+.msg small{display:block;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--mint);margin-bottom:4px}
+.flow{display:flex;gap:8px;flex-wrap:wrap;margin-top:4px}
+.flow span{font-size:.75rem;padding:5px 9px;border-radius:8px;background:rgba(34,211,238,.1);color:var(--mint);border:1px solid rgba(34,211,238,.2)}
+.typing{display:inline-flex;gap:4px}
+.typing i{width:6px;height:6px;border-radius:50%;background:var(--mint);animation:b 1.2s infinite}
+.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
+@keyframes b{0%,60%,100%{opacity:.3;transform:none}30%{opacity:1;transform:translateY(-3px)}}
+
+/* section head */
+.head{max-width:720px;margin-bottom:3.8rem}
+.head h2{margin:1rem 0 1.1rem}
+.head p{color:var(--muted);font-size:1.08rem}
+.head.center{margin-inline:auto;text-align:center}
+.head.center .eyebrow::before{display:none}
+
+/* services */
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.card{background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:2.1rem;transition:transform .3s,box-shadow .3s,border-color .3s;position:relative;overflow:hidden}
+.card:hover{transform:translateY(-4px);box-shadow:0 24px 50px -24px rgba(8,62,82,.28);border-color:rgba(8,145,178,.35)}
+.card .ic{width:50px;height:50px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(135deg,rgba(14,116,144,.12),rgba(34,211,238,.12));color:var(--teal);margin-bottom:1.5rem}
+.card h3{margin-bottom:.6rem}
+.card p{color:var(--muted);font-size:.97rem}
+.card ul{list-style:none;margin-top:1.1rem;display:grid;gap:.4rem;font-size:.9rem;color:var(--ink)}
+.card li{display:flex;gap:.5rem;align-items:flex-start}
+.card li::before{content:"";flex:none;width:6px;height:6px;border-radius:50%;background:var(--cyan);margin-top:.55rem}
+
+/* why */
+.why{background:var(--bg);color:#fff;position:relative;overflow:hidden}
+.why::before{content:"";position:absolute;right:-200px;top:-200px;width:600px;height:600px;border-radius:50%;background:radial-gradient(circle,rgba(8,145,178,.22),transparent 65%)}
+.why .head p{color:rgba(255,255,255,.65)}
+.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line-d);border:1px solid var(--line-d);border-radius:var(--r);overflow:hidden;position:relative}
+.why-item{background:var(--bg);padding:2.2rem 1.9rem}
+.why-item .n{font-family:var(--head);font-size:2.4rem;font-weight:600;line-height:1}
+.why-item h3{margin:1rem 0 .5rem;font-size:1.15rem}
+.why-item p{color:rgba(255,255,255,.6);font-size:.94rem}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;counter-reset:s}
+.step{background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:2rem 1.8rem;position:relative}
+.step::before{counter-increment:s;content:"0" counter(s);font-family:var(--head);font-weight:600;font-size:.85rem;color:#fff;background:linear-gradient(135deg,var(--teal),var(--cyan));width:38px;height:38px;border-radius:10px;display:grid;place-items:center;margin-bottom:1.3rem}
+.step h3{margin-bottom:.5rem}
+.step p{color:var(--muted);font-size:.95rem}
+.step .t{display:inline-block;margin-top:1rem;font-size:.8rem;font-weight:600;color:var(--teal);background:rgba(14,116,144,.08);padding:.25rem .6rem;border-radius:6px}
+
+/* use cases */
+.cases{background:#eef5f7}
+.case-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.case{display:flex;gap:1.3rem;background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:1.8rem}
+.case .ic{flex:none;width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:var(--bg);color:var(--glow)}
+.case h3{font-size:1.1rem;margin-bottom:.35rem}
+.case p{color:var(--muted);font-size:.95rem}
+
+/* faq */
+.faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:4rem;align-items:start}
+details{border-bottom:1px solid var(--line);padding:1.35rem 0}
+details:first-child{border-top:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;font-family:var(--head);font-weight:600;font-size:1.1rem;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.5rem;font-weight:400;color:var(--cyan);transition:transform .25s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--muted);margin-top:.8rem;max-width:640px}
+
+/* contact */
+.contact{background:var(--bg);color:#fff;position:relative;overflow:hidden}
+.contact::before{content:"";position:absolute;left:-200px;bottom:-250px;width:650px;height:650px;border-radius:50%;background:radial-gradient(circle,rgba(14,116,144,.3),transparent 65%)}
+.contact-grid{position:relative;display:grid;grid-template-columns:.9fr 1.1fr;gap:4.5rem}
+.contact h2{margin:1rem 0 1.1rem}
+.contact .sub{color:rgba(255,255,255,.65);margin-bottom:2.4rem;font-size:1.05rem}
+.clist{list-style:none;display:grid;gap:1.1rem}
+.clist a,.clist div.v{display:flex;gap:1rem;align-items:center;padding:1rem 1.1rem;border:1px solid var(--line-d);border-radius:14px;background:rgba(255,255,255,.02);transition:border-color .2s,background .2s}
+.clist a:hover{border-color:rgba(103,232,249,.35);background:rgba(8,145,178,.08)}
+.clist .ic{flex:none;width:42px;height:42px;border-radius:11px;display:grid;place-items:center;background:rgba(8,145,178,.18);color:var(--glow)}
+.clist small{display:block;font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.5)}
+.clist strong{font-weight:500}
+form{background:var(--white);color:var(--ink);border-radius:22px;padding:2.4rem;display:grid;grid-template-columns:1fr 1fr;gap:1.1rem;box-shadow:0 40px 80px -30px rgba(0,0,0,.5)}
+form h3{grid-column:1/-1;font-size:1.4rem}
+form .full{grid-column:1/-1}
+label{font-size:.85rem;font-weight:500;display:block;margin-bottom:.4rem}
+input,textarea,select{width:100%;font:inherit;font-size:.95rem;padding:.85rem 1rem;border:1px solid var(--line);border-radius:11px;background:var(--paper);color:var(--ink);transition:border-color .2s,box-shadow .2s}
+input:focus,textarea:focus,select:focus{outline:none;border-color:var(--cyan);box-shadow:0 0 0 4px rgba(8,145,178,.14)}
+textarea{min-height:130px;resize:vertical}
+.form-foot{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.form-foot span{font-size:.83rem;color:var(--muted)}
+
+/* footer */
+footer{background:#040e14;color:rgba(255,255,255,.6);padding:4rem 0 2.4rem;font-size:.92rem}
+.foot{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:3rem}
+.foot .logo{color:#fff;margin-bottom:1rem}
+.foot h4{font-family:var(--head);color:#fff;font-weight:600;font-size:.95rem;margin-bottom:1rem}
+.foot ul{list-style:none;display:grid;gap:.55rem}
+.foot a:hover{color:#fff}
+.legal{margin-top:3rem;padding-top:1.6rem;border-top:1px solid var(--line-d);display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;font-size:.85rem}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}.typing i{animation:none}}
+
+@media (max-width:1000px){
+  .nav ul,.nav>.btn{display:none}
+  .menu-btn{display:block}
+  .nav.open ul{display:flex;position:absolute;top:76px;left:0;right:0;flex-direction:column;gap:0;background:var(--bg);padding:.5rem 24px 1.5rem;border-bottom:1px solid var(--line-d)}
+  .nav.open ul a{display:block;padding:.9rem 0;border-bottom:1px solid var(--line-d)}
+  header.menu{background:var(--bg)}
+  .hero-grid,.faq-grid,.contact-grid{grid-template-columns:1fr;gap:3rem}
+  .grid3{grid-template-columns:1fr 1fr}
+  .why-grid,.steps{grid-template-columns:1fr 1fr}
+  section{padding:90px 0}
+}
+@media (max-width:640px){
+  .grid3,.why-grid,.steps,.case-grid,form,.foot{grid-template-columns:1fr}
+  form{padding:1.6rem}
+  .hero-grid{padding:120px 0 80px}
+  .case{flex-direction:column}
+}
+</style>
+</head>
+<body>
+
+<header id="top">
+  <div class="wrap nav" id="nav">
+    <a href="#" class="logo" aria-label="Searabiz home"><img src="assets/mark-white.svg" alt="" width="40" height="36">SEARABIZ</a>
+    <ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#why">Why Searabiz</a></li>
+      <li><a href="#process">Process</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="#contact" class="btn btn-primary">Free consultation</a>
+    <button class="menu-btn" aria-label="Open menu" aria-expanded="false" id="menuBtn">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <canvas id="net" aria-hidden="true"></canvas>
+  <div class="wrap hero-grid">
+    <div>
+      <span class="pill"><i></i>AI development for small &amp; medium businesses</span>
+      <h1>Put AI to work <span class="grad">in your business.</span></h1>
+      <p class="lead">Searabiz designs and builds practical AI solutions, from smart assistants to automated workflows, that save your team hours every week and help you serve customers better. No enterprise budget required.</p>
+      <div class="ctas">
+        <a href="#contact" class="btn btn-primary">Book a free consultation
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+        <a href="#services" class="btn btn-ghost">See what we build</a>
+      </div>
+      <div class="trust">
+        <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>Built for your workflows</span>
+        <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>Transparent pricing</span>
+        <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>Your data stays yours</span>
+      </div>
+    </div>
+    <div class="console reveal" aria-hidden="true">
+      <div class="console-top"><b></b><b></b><b></b></div>
+      <div class="console-body">
+        <div class="msg u">A customer just emailed asking about the status of order #4821.</div>
+        <div class="msg a"><small>Searabiz assistant</small>Found it. Order #4821 shipped this morning. I drafted a reply with the tracking link and logged the request in your CRM.
+          <div class="flow"><span>Email</span><span>Orders</span><span>CRM</span><span>Reply drafted</span></div>
+        </div>
+        <div class="msg u">Great. Summarize this week's support requests too.</div>
+        <div class="msg a"><small>Searabiz assistant</small><span class="typing"><i></i><i></i><i></i></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="eyebrow">What we build</span>
+      <h2>AI solutions that fit the way you already work.</h2>
+      <p>We start with your real problems, not the latest hype, and build tools your team will actually use.</p>
+    </div>
+    <div class="grid3">
+      <article class="card reveal">
+        <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 12a8 8 0 01-11.6 7.1L4 20l1-4.6A8 8 0 1121 12z"/><path d="M8.5 11h.01M12 11h.01M15.5 11h.01" stroke-width="2.6" stroke-linecap="round"/></svg></div>
+        <h3>AI Chatbots &amp; Assistants</h3>
+        <p>24/7 assistants for your website, support inbox or internal team, trained on your own products, policies and documents.</p>
+        <ul><li>Customer support &amp; lead capture</li><li>Internal knowledge assistants</li><li>Appointment booking</li></ul>
+      </article>
+      <article class="card reveal">
+        <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><path d="M10 6.5h4a3 3 0 013 3V14M14 17.5h-4a3 3 0 01-3-3V10"/></svg></div>
+        <h3>Workflow Automation</h3>
+        <p>Let AI handle the repetitive work: data entry, email triage, report generation, follow-ups and handoffs between tools.</p>
+        <ul><li>Email &amp; inbox automation</li><li>Automated reporting</li><li>Lead and order processing</li></ul>
+      </article>
+      <article class="card reveal">
+        <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 3H6a2 2 0 00-2 2v14a2 2 0 002 2h12a2 2 0 002-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg></div>
+        <h3>Document Intelligence</h3>
+        <p>Extract, classify and summarize information from invoices, contracts, forms and emails in seconds instead of hours.</p>
+        <ul><li>Invoice &amp; form extraction</li><li>Contract review &amp; summaries</li><li>Searchable knowledge bases</li></ul>
+      </article>
+      <article class="card reveal">
+        <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M7 9l3 3-3 3M13 15h4"/></svg></div>
+        <h3>Custom AI Applications</h3>
+        <p>Web and internal apps with AI at their core, designed around your process and built to scale as you grow.</p>
+        <ul><li>Customer-facing AI features</li><li>Internal dashboards &amp; tools</li><li>Prototypes to production</li></ul>
+      </article>
+      <article class="card reveal">
+        <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M10 13a5 5 0 007.5.5l3-3a5 5 0 00-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 00-7.5-.5l-3 3a5 5 0 007 7l1.7-1.7"/></svg></div>
+        <h3>AI Integration</h3>
+        <p>Connect leading AI models to the software you already rely on: your CRM, helpdesk, e-commerce store, spreadsheets and more.</p>
+        <ul><li>CRM &amp; helpdesk integrations</li><li>E-commerce &amp; POS</li><li>APIs &amp; data pipelines</li></ul>
+      </article>
+      <article class="card reveal">
+        <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg></div>
+        <h3>AI Strategy &amp; Training</h3>
+        <p>Not sure where to start? We map the highest-value opportunities in your business and train your team to use AI safely.</p>
+        <ul><li>AI opportunity assessment</li><li>Roadmap &amp; budgeting</li><li>Team workshops</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="why" class="why">
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="eyebrow">Why Searabiz</span>
+      <h2>Enterprise-grade AI, sized for growing businesses.</h2>
+      <p>Big consultancies build for big budgets. We focus on small and medium businesses, so every project is scoped to deliver real value quickly.</p>
+    </div>
+    <div class="why-grid reveal">
+      <div class="why-item"><div class="n grad">01</div><h3>Practical first</h3><p>We prioritize the use cases that save time or make money soonest, then build from there.</p></div>
+      <div class="why-item"><div class="n grad">02</div><h3>Right-sized cost</h3><p>Clear, fixed-scope proposals and phased delivery, so you only invest in what works.</p></div>
+      <div class="why-item"><div class="n grad">03</div><h3>Secure by design</h3><p>Your data is handled with care, with privacy and access controls built in from day one.</p></div>
+      <div class="why-item"><div class="n grad">04</div><h3>Ongoing partner</h3><p>We support, monitor and improve your AI after launch, so it keeps getting better.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="process">
+  <div class="wrap">
+    <div class="head center reveal">
+      <span class="eyebrow">How it works</span>
+      <h2>From idea to working AI, step by step.</h2>
+      <p>A simple, transparent process that keeps you in control and shows results early.</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><h3>Discover</h3><p>A free consultation to understand your business, goals and where AI can help most.</p><span class="t">Free</span></div>
+      <div class="step reveal"><h3>Plan</h3><p>A clear proposal with scope, timeline and cost, and a prototype when it helps you decide.</p><span class="t">Fixed scope</span></div>
+      <div class="step reveal"><h3>Build</h3><p>We develop, test and integrate your solution, with regular demos along the way.</p><span class="t">Weekly demos</span></div>
+      <div class="step reveal"><h3>Launch &amp; grow</h3><p>We deploy, train your team and keep improving the system as your needs evolve.</p><span class="t">Ongoing support</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="cases">
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="eyebrow">Where AI helps</span>
+      <h2>Real opportunities across every kind of business.</h2>
+      <p>A few examples of what AI can do for businesses like yours.</p>
+    </div>
+    <div class="case-grid">
+      <div class="case reveal"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><path d="M3 6h18M16 10a4 4 0 01-8 0"/></svg></div><div><h3>Retail &amp; e-commerce</h3><p>Product Q&amp;A assistants, order-status automation, personalized recommendations and review analysis.</p></div></div>
+      <div class="case reveal"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/></svg></div><div><h3>Professional services</h3><p>Proposal and report drafting, client intake, document review and meeting summaries.</p></div></div>
+      <div class="case reveal"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></div><div><h3>Healthcare &amp; clinics</h3><p>Appointment scheduling, patient FAQs, intake form processing and front-desk support.</p></div></div>
+      <div class="case reveal"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 21h18M5 21V10l7-6 7 6v11"/><path d="M10 21v-6h4v6"/></svg></div><div><h3>Real estate &amp; property</h3><p>Lead qualification, listing descriptions, tenant support and maintenance request routing.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap faq-grid">
+    <div class="head reveal" style="margin-bottom:0">
+      <span class="eyebrow">FAQ</span>
+      <h2>Questions, answered.</h2>
+      <p>Don’t see yours? <a href="#contact" style="color:var(--teal);font-weight:600">Get in touch</a> and we’ll be happy to help.</p>
+    </div>
+    <div class="reveal">
+      <details open><summary>Is AI really worth it for a small business?</summary><p>Yes, when it’s applied to the right problems. Many small teams spend hours each week on repetitive tasks like answering common questions, entering data or writing routine emails. Automating even a few of these frees up time for work that grows the business.</p></details>
+      <details><summary>How much does a project cost?</summary><p>It depends on scope. We offer a free consultation, then a clear fixed-scope proposal so you know the cost upfront. Many projects start small, with a focused assistant or automation, and expand once they prove their value.</p></details>
+      <details><summary>How long does it take?</summary><p>Simple assistants and automations can often be live within a few weeks. Larger custom applications are delivered in phases, with working results along the way.</p></details>
+      <details><summary>Is my business data safe?</summary><p>Data security is part of every project. We use reputable AI providers, limit access to what’s needed, and can discuss options that keep sensitive data within your control.</p></details>
+      <details><summary>Do we need technical staff?</summary><p>No. We handle the technical work and train your team to use the tools with confidence. We also offer ongoing support after launch.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap contact-grid">
+    <div class="reveal">
+      <span class="eyebrow" style="color:var(--glow)">Contact</span>
+      <h2>Let’s find where AI can help your business.</h2>
+      <p class="sub">Book a free, no-obligation consultation. Tell us about your business and we’ll get back to you within one business day.</p>
+      <ul class="clist">
+        <li><a href="tel:+17577737363"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1.9.4 1.8.7 2.7a2 2 0 01-.5 2.1L8 9.8a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.4c.9.3 1.8.6 2.7.7a2 2 0 011.7 2z"/></svg></span><span><small>Phone</small><strong>(757) 773-7363</strong></span></a></li>
+        <li><a href="mailto:support@searabiz.com"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><span><small>Email</small><strong>support@searabiz.com</strong></span></a></li>
+        <li><div class="v"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></span><span><small>Office</small><strong>122 Lake Dr, Sterling, VA</strong></span></div></li>
+      </ul>
+    </div>
+    <form class="reveal" id="contactForm" novalidate>
+      <h3>Request a free consultation</h3>
+      <div><label for="name">Name</label><input id="name" name="name" required autocomplete="name"></div>
+      <div><label for="email">Email</label><input id="email" name="email" type="email" required autocomplete="email"></div>
+      <div><label for="company">Company</label><input id="company" name="company" autocomplete="organization"></div>
+      <div><label for="topic">Interested in</label>
+        <select id="topic" name="topic">
+          <option>AI Chatbots &amp; Assistants</option><option>Workflow Automation</option><option>Document Intelligence</option>
+          <option>Custom AI Applications</option><option>AI Integration</option><option>AI Strategy &amp; Training</option><option>Not sure yet</option>
+        </select></div>
+      <div class="full"><label for="message">Tell us about your project</label><textarea id="message" name="message" required placeholder="What would you like AI to help with?"></textarea></div>
+      <div class="form-foot">
+        <span>Opens your email app with the message ready to send.</span>
+        <button class="btn btn-primary" type="submit">Send request</button>
+      </div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a href="#" class="logo"><img src="assets/mark-white.svg" alt="" width="40" height="36">SEARABIZ</a>
+        <p style="max-width:340px">AI development for small and medium businesses. Practical solutions that save time and help you grow.</p>
+      </div>
+      <div><h4>Explore</h4><ul><li><a href="#services">Services</a></li><li><a href="#why">Why Searabiz</a></li><li><a href="#process">Process</a></li><li><a href="#faq">FAQ</a></li></ul></div>
+      <div><h4>Contact</h4><ul><li><a href="tel:+17577737363">(757) 773-7363</a></li><li><a href="mailto:support@searabiz.com">support@searabiz.com</a></li><li>122 Lake Dr, Sterling, VA</li></ul></div>
+    </div>
+    <div class="legal"><span>© <span id="yr">2026</span> Searabiz. All rights reserved.</span><span>searabiz.com</span></div>
+  </div>
+</footer>
+
+<script>
+const header=document.getElementById('top'),nav=document.getElementById('nav'),mb=document.getElementById('menuBtn');
+const onScroll=()=>header.classList.toggle('scrolled',scrollY>30);
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+mb.addEventListener('click',()=>{const o=nav.classList.toggle('open');header.classList.toggle('menu',o);mb.setAttribute('aria-expanded',o)});
+nav.querySelectorAll('ul a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');header.classList.remove('menu');mb.setAttribute('aria-expanded',false)}));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+document.getElementById('yr').textContent=new Date().getFullYear();
+document.getElementById('contactForm').addEventListener('submit',e=>{
+  e.preventDefault();const f=e.target;if(!f.reportValidity())return;
+  const v=n=>f.elements[n].value.trim();
+  const body=`Name: ${v('name')}\nEmail: ${v('email')}\nCompany: ${v('company')}\nInterested in: ${v('topic')}\n\n${v('message')}`;
+  location.href=`mailto:support@searabiz.com?subject=${encodeURIComponent('Consultation request: '+v('topic'))}&body=${encodeURIComponent(body)}`;
+});
+/* network background */
+(()=>{const c=document.getElementById('net'),x=c.getContext('2d');let w,h,pts,dpr=Math.min(devicePixelRatio||1,2);
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function init(){w=c.clientWidth;h=c.clientHeight;c.width=w*dpr;c.height=h*dpr;x.setTransform(dpr,0,0,dpr,0,0);
+ const n=Math.round(Math.min(70,w*h/18000));pts=Array.from({length:n},()=>({x:Math.random()*w,y:Math.random()*h,vx:(Math.random()-.5)*.3,vy:(Math.random()-.5)*.3}))}
+function draw(){x.clearRect(0,0,w,h);for(const p of pts){if(!still){p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>w)p.vx*=-1;if(p.y<0||p.y>h)p.vy*=-1}}
+ for(let i=0;i<pts.length;i++){for(let j=i+1;j<pts.length;j++){const a=pts[i],b=pts[j],d=Math.hypot(a.x-b.x,a.y-b.y);if(d<150){x.strokeStyle=`rgba(34,211,238,${(1-d/150)*.35})`;x.lineWidth=1;x.beginPath();x.moveTo(a.x,a.y);x.lineTo(b.x,b.y);x.stroke()}}}
+ x.fillStyle='rgba(103,232,249,.8)';for(const p of pts){x.beginPath();x.arc(p.x,p.y,1.8,0,7);x.fill()}
+ if(!still)requestAnimationFrame(draw)}
+addEventListener('resize',()=>{init();if(still)draw()});init();draw()})();
+</script>
+</body>
+</html>
